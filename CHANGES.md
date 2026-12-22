@@ -1,5 +1,9 @@
 # Changes log for the Ruby CFF Library
 
+## 1.4.0
+
+* Fix APA style output for hyphenated first names.
+
 ## 1.3.0
 
 * Abstract out parsing YAML.
