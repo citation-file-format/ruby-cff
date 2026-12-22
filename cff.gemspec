@@ -59,7 +59,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rubocop-minitest', '~> 0.39.0'
   spec.add_development_dependency 'rubocop-performance', '~> 1.26.0'
   spec.add_development_dependency 'rubocop-rake', '~> 0.7.0'
-  spec.add_development_dependency 'simplecov', '0.18.3'
+  spec.add_development_dependency 'simplecov', '0.22.0'
   spec.add_development_dependency 'simplecov-lcov', '~> 0.8.0'
   spec.add_development_dependency 'test_construct', '~> 2.0'
 end
