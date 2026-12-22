@@ -11,9 +11,9 @@ jobs:
         ruby: ['3.2', '3.3', '3.4', '4.0', head, jruby, jruby-head, truffleruby, truffleruby-head]
         include:
           - os: macos
-            ruby: '3.2'
+            ruby: '4.0'
           - os: windows
-            ruby: '3.2'
+            ruby: '4.0'
     runs-on: ${{ matrix.os }}-latest
     continue-on-error: ${{ endsWith(matrix.ruby, 'head') || matrix.os == 'windows' }}
     steps:
@@ -49,7 +49,7 @@ jobs:
     - name: Install and set up ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '3.4'
+        ruby-version: '4.0'
         bundler-cache: true
 
     - name: Run isolated tests
@@ -60,7 +60,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu, macos]
-        ruby: ['3.2', '3.3', '3.4', '4.0', head]
+        ruby: ['3.4', '4.0', head]
     runs-on: ${{ matrix.os }}-latest
     continue-on-error: true
     steps:
